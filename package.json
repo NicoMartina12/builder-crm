@@ -78,5 +78,8 @@
     "vitest": "^5.0.3"
   },
   "description": "CRM multicanal con agente de IA, para agencias que despliegan una instancia por cliente",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "esbuild": "^0.28.2"
+  }
 }
